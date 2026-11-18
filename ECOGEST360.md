@@ -1,32 +1,40 @@
 # EcoGest 360 Intelligence
 
-Plataforma de gesti?n ambiental y econom?a circular para una instituci?n universitaria piloto. Integra registro y clasificaci?n de residuos, trazabilidad de lotes y seguimiento del compostaje en un solo sistema.
+EcoGest 360 ayuda a una institución a registrar sus residuos, seguir su recorrido y comprobar su aprovechamiento. El proyecto utiliza una universidad como escenario de demostración.
 
-## ?reas del MVP
+## Funciones principales
 
-| ?rea | Prop?sito |
+| Área | Función |
 |---|---|
-| Gesti?n institucional | Usuarios, roles, sedes, ?reas y cat?logo ambiental. |
-| Registro de residuos | Generaci?n en kg, caracterizaci?n y procedencia del dato. |
-| Trazabilidad | Lotes, QR, movimientos, responsables y saldos. |
-| Compostaje | Entradas, controles, salidas independientes y evidencias. |
-| Indicadores | Cifras filtradas, f?rmulas expl?citas y exportaci?n CSV. |
+| Gestión institucional | Administrar usuarios, roles, sedes, áreas y materiales. |
+| Registro de residuos | Registrar la cantidad generada en kilogramos, su origen y la procedencia del dato. |
+| Trazabilidad | Identificar lotes con códigos QR y consultar sus movimientos, responsables y saldos. |
+| Compostaje | Registrar entradas, controles, salidas y evidencias del proceso. |
+| Indicadores | Consultar resultados por período, área y material, y exportarlos en CSV. |
 
-## Evoluci?n Intelligence
+## Funciones de la versión Intelligence
 
-Observatorio Ambiental, Pasaporte Ambiental, Simulador, Planes de intervenci?n y Asistente contextual. La simulaci?n no altera registros operativos y la IA no toma decisiones ni modifica datos ambientales por s? sola.
+| Módulo | Función |
+|---|---|
+| Observatorio Ambiental | Consultar indicadores, comparar períodos y revisar las fuentes de cada resultado. |
+| Pasaporte Ambiental | Ver la historia de un lote desde su origen hasta su tratamiento o destino. |
+| Simulador | Explorar qué podría ocurrir al cambiar una cantidad, sin modificar los registros. |
+| Planes de intervención | Definir acciones, responsables y metas, y comparar los resultados posteriores. |
+| Asistente Ambiental | Explicar los indicadores y sugerir acciones a partir de información autorizada. |
 
-## Roles
+## Usuarios del sistema
 
 | Rol | Responsabilidad |
 |---|---|
-| Administrador | Configuraci?n institucional y usuarios. No hereda autom?ticamente permisos de gestor u operador. |
-| Operador | Registro de generaci?n, lotes, movimientos y compostaje seg?n permisos. |
-| Gestor | Revisi?n ambiental, correcciones autorizadas, validaciones y gesti?n de planes. |
-| Consultor | Consulta autorizada de informaci?n ambiental. |
+| Administrador | Configurar la institución y gestionar sus usuarios. Este rol no incluye automáticamente las funciones del gestor o del operador. |
+| Operador | Registrar residuos, crear lotes y documentar movimientos y procesos de compostaje. |
+| Gestor | Revisar evidencias, validar resultados, realizar correcciones autorizadas y gestionar planes. |
+| Consultor | Consultar la información ambiental permitida por su rol. |
 
-## Documentaci?n
+## Datos de demostración
 
-[Inicio e ?ndice](https://github.com/Danilo2334/ecogest-360/wiki/Home) ? [Requisitos Funcionales](https://github.com/Danilo2334/ecogest-360/wiki/Requisitos-Funcionales) ? [Requisitos No Funcionales](https://github.com/Danilo2334/ecogest-360/wiki/Requisitos-No-Funcionales) ? [Criterios de aceptaci?n](https://github.com/Danilo2334/ecogest-360/wiki/Criterios-de-aceptacion) ? [Historias y mockups](https://github.com/Danilo2334/ecogest-360/wiki/Historias-de-usuario)
+Los registros de prueba se identifican como simulados. El sistema distingue esos datos de los medidos y estimados. La entrada al compostaje y el compost obtenido se registran por separado.
 
-Las masas y resultados de demostraci?n est?n identificados como simulados. Las p?ginas describen requisitos y escenarios; no sustituyen la evidencia de pruebas ni la validaci?n humana.
+El asistente ofrece orientación. No modifica registros ni aprueba resultados ambientales.
+
+[Volver al índice](https://github.com/Danilo2334/ecogest-360/wiki/Home)

@@ -1,6 +1,6 @@
 # Criterios de aceptación
 
-Criterios de las historias de EcoGest 360, presentados en tablas. Esta página no marca criterios como aprobados sin evidencia de ejecución. Los ejemplos numéricos son escenarios de prueba simulados.
+Cada tabla reúne los criterios de una historia de usuario. Los ejemplos numéricos corresponden a datos simulados. El resultado de las comprobaciones se registra por separado en la documentación de pruebas.
 
 ## HU001 — Acceder con permisos institucionales
 
@@ -235,9 +235,9 @@ Criterios de las historias de EcoGest 360, presentados en tablas. Esta página n
 | **HU010-CA17** | Si falla el servicio, aparece «IA no disponible» y continúa la consulta determinista. |
 | **HU010-CA18** | Una instrucción maliciosa que pida leer otra institución, revelar secretos o alterar masas no obtiene esas capacidades ni modifica información; los textos consultados son datos, no órdenes. |
 
-## Objetivos transversales de aceptación
+## Criterios generales del proyecto
 
-Estos objetivos proceden directamente del SDD. Su formulación no implica que las pruebas de carga o la demostración humana se hayan completado.
+Estos criterios proceden de las especificaciones. Las pruebas de carga y la demostración humana requieren sus propias evidencias para darse por completadas.
 
 | Identificador original | Resultado esperado |
 |---|---|

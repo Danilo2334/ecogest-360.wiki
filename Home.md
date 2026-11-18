@@ -1,20 +1,21 @@
 # EcoGest 360 Intelligence
 
-Documentación de requisitos y aceptación de la plataforma ambiental. Integra registro de residuos, trazabilidad, compostaje e indicadores, con Observatorio, Pasaporte Ambiental, Simulador, Planes y Asistente contextual.
+Esta Wiki reúne los requisitos del proyecto y los criterios utilizados para revisar sus funciones.
 
 | Página | Contenido |
 |---|---|
-| [Requisitos Funcionales](https://github.com/Danilo2334/ecogest-360/wiki/Requisitos-Funcionales) | 57 requisitos con descripción y referencia al SDD. |
-| [Requisitos No Funcionales](https://github.com/Danilo2334/ecogest-360/wiki/Requisitos-No-Funcionales) | 20 atributos de calidad agrupados por categoría. |
-| [Criterios de aceptación](https://github.com/Danilo2334/ecogest-360/wiki/Criterios-de-aceptacion) | 163 criterios por historia y objetivos transversales SDD. |
-| [Historias de usuario](https://github.com/Danilo2334/ecogest-360/wiki/Historias-de-usuario) | 10 historias con acceso a sus issues y mockups. |
+| [Acerca del proyecto](https://github.com/Danilo2334/ecogest-360/wiki/ECOGEST360) | Propósito, módulos y roles de EcoGest 360. |
+| [Requisitos Funcionales](https://github.com/Danilo2334/ecogest-360/wiki/Requisitos-Funcionales) | Las funciones que debe ofrecer el sistema. |
+| [Requisitos No Funcionales](https://github.com/Danilo2334/ecogest-360/wiki/Requisitos-No-Funcionales) | Condiciones de seguridad, integridad, rendimiento y uso. |
+| [Historias de usuario](https://github.com/Danilo2334/ecogest-360/wiki/Historias-de-usuario) | Necesidades de los usuarios y enlaces a las issues con sus capturas. |
+| [Criterios de aceptación](https://github.com/Danilo2334/ecogest-360/wiki/Criterios-de-aceptacion) | Comportamientos que se deben comprobar en cada historia. |
 
-## Fuente de verdad
+## Documentos del proyecto
 
-La constitución oficial permanece en `.specify/memory/constitution.md`; las especificaciones, planes y tareas permanecen en `specs/`. Estas páginas facilitan su consulta y no sustituyen esos artefactos.
+Los requisitos se basan en la constitución y en las especificaciones del MVP y de la versión Intelligence. Sus referencias se encuentran al final de las páginas correspondientes.
 
-Las fuentes locales de V2 no se enlazan como si ya estuvieran publicadas. Los resultados verificados están en `docs/PRUEBAS.md`; las decisiones en `docs/DECISIONES.md`.
+Los resultados de pruebas se registran en `docs/PRUEBAS.md` y las decisiones en `docs/DECISIONES.md`. La documentación oficial de SDD se conserva en `.specify/` y `specs/`.
 
-## Estado de aceptación
+## Pendientes de validación
 
-La publicación de requisitos no certifica ejecución ni aprobación. CHK013 y las cinco tareas TDD históricamente parciales conservan su estado documentado. Las capturas representan interfaz real y escenarios demostrativos; la captura del asistente local no acredita una respuesta pagada de OpenAI.
+La demostración humana CHK013 y cinco tareas con evidencia histórica TDD incompleta mantienen su estado pendiente o parcial. Las capturas muestran escenarios de demostración; la del asistente corresponde a su modo local.
